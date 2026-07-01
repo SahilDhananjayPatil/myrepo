@@ -40,3 +40,5 @@ app.post("/addUser", async (req, res) => {
 app.listen(PORT, () => {
     console.log(`server running on port ${PORT}`);
 });
+
+console.log("this is additional comment by Sahil just for practice")
